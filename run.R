@@ -12,7 +12,9 @@ run_pipeline <- function(name, only_emotion_words, min_emoji_posts) {
              MIN_EMOJI_POSTS = min_emoji_posts)
   on.exit(Sys.unsetenv(c("RUN_NAME", "ONLY_EMOTION_WORDS", "MIN_EMOJI_POSTS")))
   for (s in c("R/01_load_data.R", "R/02_preprocess.R", "R/03_build_network.R",
-              "R/04_emoji_emotions.R", "R/05_word_emotions.R", "R/06_plots.R")) {
+              "R/04_emoji_emotions.R", "R/05_word_emotions.R", "R/06_plots.R",
+              "R/07_node_emotions.R", "R/08_centrality.R",
+              "R/09_communities.R", "R/10_pmi.R")) {
     source(s)
   }
 }

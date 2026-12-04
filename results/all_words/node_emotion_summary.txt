@@ -1,0 +1,49 @@
+Network tweets (train, with an emoji node): 734
+Mean number of labels per tweet: 2.49
+Base rates:
+  anger 0.33
+  anticipation 0.12
+  disgust 0.33
+  fear 0.16
+  joy 0.50
+  love 0.19
+  optimism 0.29
+  pessimism 0.13
+  sadness 0.34
+  surprise 0.06
+  trust 0.04
+
+Nodes tested (in >= 10 tweets): emojis 25 of 91 | words 81 of 1138
+Permutations: 5000 | BH within node type, q < 0.05
+Significant node x emotion results - emojis: 43 of 275 (more: 25 | less: 18 )
+Significant node x emotion results - words: 41 of 891 (more: 34 | less: 7 )
+
+Emojis most over-represented for each emotion (share of their tweets with the label):
+  anger: 😤 (100%), 😡 (96%), 🙈 (62%)
+  anticipation: -
+  disgust: 😤 (94%), 😡 (83%), 😒 (82%)
+  fear: 😳 (44%)
+  joy: 😍 (100%), 💕 (100%), ☺ (93%)
+  love: ❤ (73%), 💕 (73%), 😍 (68%)
+  optimism: ☺ (64%)
+  pessimism: -
+  sadness: 😢 (100%), 😭 (77%), 😩 (76%)
+  surprise: -
+  trust: -
+
+Words most over-represented for each emotion:
+  anger: fuming (100%), shit (86%), hate (82%)
+  anticipation: -
+  disgust: terrible (92%), fuming (82%), hate (82%)
+  fear: nervous (100%), nightmare (92%), bad (55%)
+  joy: happy (100%), see (100%), smiling (100%)
+  love: love (86%), smile (73%), happy (67%)
+  optimism: smile (80%), smiling (75%), happy (67%)
+  pessimism: sad (64%)
+  sadness: depressing (100%), sad (100%)
+  surprise: shocking (80%)
+  trust: -
+
+Strongest significant SemEval emotion matches the lexicon emotion (8 shared emotions):
+  emoji: 14 of 16 nodes (88%) - chance level about 19%
+  word: 12 of 13 nodes (92%) - chance level about 28%
