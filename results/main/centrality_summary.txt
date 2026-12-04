@@ -1,0 +1,30 @@
+Word nodes: 279 | Emoji nodes: 90 | Edges: 1081 | Connected components: 1 (largest: 369 nodes)
+Density (edges / possible word-emoji pairs): 0.043
+Average degree - words: 3.87 (4.3% of the 90 emojis); median 2, max 26
+Average degree - emojis: 12.01 (4.3% of the 279 words); median 9, max 113
+Edges touching the 5 highest-degree emojis (😂 😭 😩 ❤ 🙄): 24.9% of edges, 28.3% of total weight
+Edges seen in only one tweet (weight 1): 82.1%
+
+Top 10 by each measure:
+  EMOJIS
+    degree: 😂 (113), 😭 (51), 😩 (39), ❤ (34), 🙄 (32), 😊 (28), 😅 (27), 😍 (25), 🙃 (25), 🙈 (23)
+    strength: 😂 (178), 😭 (70), 😩 (48), ❤ (47), 😊 (39), 🙄 (38), 😅 (33), 🙈 (33), 😍 (29), 🙃 (28)
+    betweenness: 😂 (0.489), 😭 (0.112), ❤ (0.102), 😊 (0.059), 😩 (0.050), 😅 (0.045), ☺ (0.040), 🙈 (0.036), 😍 (0.032), 🙄 (0.030)
+    closeness: 😂 (0.737), 😭 (0.633), ❤ (0.632), 😊 (0.622), 🙈 (0.597), 😅 (0.596), ☺ (0.570), 💕 (0.563), 💖 (0.560), 😍 (0.550)
+    eigenvector: 😂 (1.000), 😭 (0.306), 😊 (0.216), ❤ (0.215), 😅 (0.188), 😩 (0.165), 🙄 (0.144), 🙈 (0.114), 😍 (0.109), 🙃 (0.097)
+  WORDS
+    degree: love (26), good (24), happy (22), time (18), smile (16), cheer (15), terrible (14), tomorrow (14), nightmare (13), watch (13)
+    strength: love (46), good (36), happy (32), time (29), smile (22), nervous (21), cheer (20), tomorrow (19), hilarious (18), fuming (18)
+    betweenness: love (0.189), time (0.102), happy (0.102), good (0.092), shit (0.039), nervous (0.036), start (0.028), hilarious (0.024), cheer (0.024), thought (0.022)
+    closeness: time (0.696), good (0.686), love (0.679), hilarious (0.671), happy (0.644), start (0.631), shit (0.629), bully (0.628), dull (0.627), raging (0.619)
+    eigenvector: time (0.470), good (0.368), hilarious (0.337), love (0.292), happy (0.223), bully (0.198), shit (0.195), start (0.182), raging (0.181), dull (0.175)
+
+Spearman correlation of each measure with frequency (n_tweets):
+  emojis: degree 0.94, strength 0.96, betweenness 0.87, closeness 0.75, eigenvector 0.82
+  words : degree 0.89, strength 0.93, betweenness 0.82, closeness 0.73, eigenvector 0.67
+
+Degree relative to frequency (nodes in >= 10 tweets):
+  emojis, more partners than expected: 😅 (1.39x; degree 27, 13 tweets), 🤗 (1.26x; degree 19, 10 tweets), 🙃 (1.12x; degree 25, 15 tweets), 😳 (1.03x; degree 20, 13 tweets), 😢 (1.01x; degree 21, 14 tweets), 😊 (1.00x; degree 28, 19 tweets)
+  emojis, fewer partners than expected: 😡 (0.68x; degree 16, 16 tweets), 😭 (0.78x; degree 51, 46 tweets), 🙄 (0.79x; degree 32, 28 tweets), ☺ (0.79x; degree 13, 11 tweets), 😘 (0.80x; degree 12, 10 tweets), 🤔 (0.80x; degree 12, 10 tweets)
+  words, more partners than expected: terrible (1.29x; degree 14, 12 tweets), smile (1.20x; degree 16, 15 tweets), cheer (1.20x; degree 15, 14 tweets), depressing (1.19x; degree 12, 11 tweets), shaking (1.19x; degree 11, 10 tweets), nightmare (1.11x; degree 13, 13 tweets)
+  words, fewer partners than expected: fuming (0.61x; degree 9, 17 tweets), nervous (0.74x; degree 11, 17 tweets), start (0.76x; degree 7, 10 tweets), love (0.87x; degree 26, 37 tweets), time (0.89x; degree 18, 24 tweets), hate (0.90x; degree 9, 11 tweets)

@@ -11,8 +11,10 @@ Word nodes by number of emotions:
 
 Word nodes by primary emotion (multiple = linked to 2 or more emotions):
 
-       anger anticipation      disgust         fear          joy     multiple      sadness     surprise        trust         <NA> 
-          14           14            5           17           21          160           19            6           23          859 
+       anger anticipation      disgust         fear          joy     multiple      sadness     surprise 
+          14           14            5           17           21          160           19            6 
+       trust         <NA> 
+          23          859 
 
 Words linked to each emotion (a word with 2 emotions counts in both):
        anger anticipation      disgust         fear          joy      sadness     surprise        trust 
