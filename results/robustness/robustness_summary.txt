@@ -1,0 +1,33 @@
+A. Network size
+  main       words  279 | emojis  90 | edges  1081 | avg degree words 3.87, emojis 12.01
+  all_words  words 1138 | emojis  91 | edges  3999 | avg degree words 3.51, emojis 43.95
+  emoji_min5 words  276 | emojis  63 | edges   957 | avg degree words 3.47, emojis 15.19
+
+B. Step 7 - emoji/word emotion associations
+  all_words vs main (emojis): 275 shared tests (25 nodes); of 44 significant in main, 42 (95%) also significant in the same direction; correlation of differences r = 1.00
+  emoji_min5 vs main (emojis): 275 shared tests (25 nodes); of 44 significant in main, 37 (84%) also significant in the same direction; correlation of differences r = 1.00
+  all_words vs main (words): 242 shared tests (22 nodes); of 42 significant in main, 30 (71%) also significant in the same direction; correlation of differences r = 1.00
+  emoji_min5 vs main (words): 231 shared tests (21 nodes); of 42 significant in main, 34 (81%) also significant in the same direction; correlation of differences r = 1.00
+  Top significant emojis per emotion:
+  main       anger: 😤😡🙈 | disgust: 😤😡😒 | fear: 😳 | joy: 😍💕☺ | love: ❤💕😍 | sadness: 😢😭😩
+  all_words  anger: 😤😡🙈 | disgust: 😤😡😒 | fear: 😳 | joy: 😍💕☺ | love: ❤💕😍 | sadness: 😢😭😩
+  emoji_min5 anger: 😤😡 | disgust: 😤😡😒 | fear: 😳 | joy: 😍💕☺ | love: ❤💕😍 | sadness: 😢😭😩
+
+C. Step 8 - centrality
+  all_words vs main: 9 of the top-10 emojis by degree shared; Spearman over 90 shared emojis: degree 0.93, betweenness 0.83; highest betweenness: 😂 (main) vs 😂
+  emoji_min5 vs main: 10 of the top-10 emojis by degree shared; Spearman over 63 shared emojis: degree 1.00, betweenness 0.99; highest betweenness: 😂 (main) vs 😂
+
+D. Step 9 - communities
+  main       Best modularity Q = 0.421 (all runs: mean 0.413, min 0.404) | Communities in best run: 10 (all runs: 9-13) | Stability: mean NMI of runs vs best = 0.70 (share of runs with NMI > 0.9: 0.01)
+  all_words  Best modularity Q = 0.375 (all runs: mean 0.373, min 0.369) | Communities in best run: 16 (all runs: 13-18) | Stability: mean NMI of runs vs best = 0.81 (share of runs with NMI > 0.9: 0.01)
+  emoji_min5 Best modularity Q = 0.425 (all runs: mean 0.417, min 0.406) | Communities in best run: 11 (all runs: 9-12) | Stability: mean NMI of runs vs best = 0.80 (share of runs with NMI > 0.9: 0.05)
+  all_words vs main: emoji community membership agreement over 90 shared emojis: NMI 0.48, adjusted Rand 0.16
+  emoji_min5 vs main: emoji community membership agreement over 63 shared emojis: NMI 0.76, adjusted Rand 0.54
+  Community most over-represented for each emotion (its top emojis, +pts vs base rate):
+  main       anger: 🙈🙅🔫😮 (+30) | disgust: 😩😡😒😓 (+31) | fear: 🙃😳😕😬 (+21) | joy: 😍😘🙌👍 (+36) | love: ❤😊☺🎉 (+30) | sadness: 😭🙄😢😑 (+36)
+  all_words  anger: 😡💘👊🍕 (+39) | disgust: 😒💁 (+33) | fear: 😳💪🙅😨 (+25) | joy: ❤😊😘💕 (+33) | love: ❤😊😘💕 (+32) | sadness: 😭🙄🙃💔 (+29)
+  emoji_min5 anger: 😡😒😪💁 (+38) | disgust: 😡😒😪💁 (+38) | fear: 🙃😳😰😕 (+24) | joy: ❤😊😍☺ (+32) | love: ❤😊😍☺ (+26) | sadness: 😭🙄😢😑 (+37)
+
+E. Step 10 - PMI word-emoji pairs
+  all_words vs main: significant pairs 32 (main) vs 93; 30 of main's significant pairs (94%) also significant; PMI correlation over 43 pairs tested in both: r = 1.00
+  emoji_min5 vs main: significant pairs 32 (main) vs 31; 31 of main's significant pairs (97%) also significant; PMI correlation over 43 pairs tested in both: r = 1.00
