@@ -1,0 +1,28 @@
+Emotion-association network:  91 emojis x 11 emotions, learned from 734 train tweets (smoothing 5 )
+Held-out tweets with an emoji node: dev 200 | test 725 | test tweets with an EmoTag-covered emoji: 92.0 %
+
+TEST results (thresholds chosen on dev):
+  network    macro-AUC(8) 0.701  macro-AUC(11) 0.714 | 8 emotions: micro-F1 0.543, Jaccard 0.440 | 11 emotions: micro-F1 0.552, Jaccard 0.425
+  community  macro-AUC(8) 0.670  macro-AUC(11) 0.687 | 8 emotions: micro-F1 0.450, Jaccard 0.309 | 11 emotions: micro-F1 0.471, Jaccard 0.335
+  EmoTag     macro-AUC(8) 0.680  macro-AUC(11)   NA | 8 emotions: micro-F1 0.515, Jaccard 0.369 | 11 emotions: micro-F1   NA, Jaccard   NA
+  base_rate  macro-AUC(8) 0.500  macro-AUC(11) 0.500 | 8 emotions: micro-F1 0.364, Jaccard 0.222 | 11 emotions: micro-F1 0.372, Jaccard 0.228
+
+Bootstrap 95% CI, macro-AUC over the 8 shared emotions:
+  network: [0.673, 0.729]
+  community: [0.645, 0.696]
+  EmoTag: [0.653, 0.707]
+  network - EmoTag: [-0.007, 0.050]
+  network - community: [0.002, 0.060]
+
+AUC per emotion on TEST (base rate = share of test tweets with the label):
+  anger         base 0.27 | network 0.800 | community 0.756 | EmoTag 0.713
+  anticipation  base 0.12 | network 0.583 | community 0.519 | EmoTag 0.497
+  disgust       base 0.26 | network 0.768 | community 0.695 | EmoTag 0.756
+  fear          base 0.09 | network 0.624 | community 0.595 | EmoTag 0.630
+  joy           base 0.62 | network 0.847 | community 0.814 | EmoTag 0.799
+  love          base 0.24 | network 0.757 | community 0.718 | EmoTag   NA
+  optimism      base 0.40 | network 0.758 | community 0.747 | EmoTag   NA
+  pessimism     base 0.10 | network 0.729 | community 0.738 | EmoTag   NA
+  sadness       base 0.33 | network 0.830 | community 0.780 | EmoTag 0.802
+  surprise      base 0.06 | network 0.585 | community 0.637 | EmoTag 0.613
+  trust         base 0.04 | network 0.570 | community 0.564 | EmoTag 0.633
