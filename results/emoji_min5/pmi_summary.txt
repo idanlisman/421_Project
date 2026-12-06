@@ -1,0 +1,57 @@
+Network tweets (N): 542 | word-emoji pairs (edges): 957
+Pairs with n_we >= 3 (tested): 43 (4.5% of pairs)
+Significant (one-sided Fisher, BH q < 0.05): 31
+Tested pairs with PMI > 0: 42 | PMI <= 0: 1
+Spearman correlation of raw count with PMI (tested pairs): -0.13
+
+Top pairs by RAW COUNT (what the edge weights emphasise):
+  time + 😂: 9 tweets (expected 4.2), PMI 1.08, q = 0.024 | joy 100%, optimism 56%
+  fuming + 😡: 8 tweets (expected 0.5), PMI 3.99, q = 0.000 | anger 100%, disgust 88%
+  hilarious + 😂: 7 tweets (expected 2.4), PMI 1.55, q = 0.010 | joy 100%
+  good + 😂: 6 tweets (expected 4.6), PMI 0.38
+  hate + 😩: 5 tweets (expected 0.6), PMI 3.13, q = 0.001 | disgust 100%, anger 80%, sadness 80%
+  love + ❤: 5 tweets (expected 1.5), PMI 1.75, q = 0.022 | joy 100%, love 100%, optimism 60%
+  birthday + 🎉: 4 tweets (expected 0.1), PMI 6.18, q = 0.000 | joy 100%, love 100%, optimism 50%
+  fall + 🍂: 4 tweets (expected 0.1), PMI 5.69, q = 0.000 | joy 75%, love 50%, optimism 50%
+  cheer + ☺: 4 tweets (expected 0.3), PMI 3.92, q = 0.001 | joy 100%, love 75%, optimism 50%
+  glee + 😭: 4 tweets (expected 0.6), PMI 2.75, q = 0.005 | sadness 100%, joy 75%
+  happy + 😊: 4 tweets (expected 0.7), PMI 2.44, q = 0.010 | joy 100%, optimism 75%, love 50%
+  bully + 😂: 4 tweets (expected 1.1), PMI 1.85, q = 0.022 | anger 50%, disgust 50%, joy 50%, optimism 50%
+
+Top SIGNIFICANT pairs by PMI (genuinely associated):
+  birthday + 🎉: 4 tweets (expected 0.1), PMI 6.18, q = 0.000 | joy 100%, love 100%, optimism 50%
+  fall + 🍂: 4 tweets (expected 0.1), PMI 5.69, q = 0.000 | joy 75%, love 50%, optimism 50%
+  fall + 🍁: 3 tweets (expected 0.1), PMI 5.54, q = 0.000 | joy 67%, optimism 67%
+  watch + ☹: 3 tweets (expected 0.1), PMI 4.64, q = 0.001 | disgust 100%, sadness 100%, anger 67%
+  long + ☺: 3 tweets (expected 0.1), PMI 4.62, q = 0.001 | joy 67%, optimism 67%
+  dread + 😩: 3 tweets (expected 0.2), PMI 4.13, q = 0.001 | sadness 100%, disgust 67%
+  nervous + 😬: 3 tweets (expected 0.2), PMI 4.05, q = 0.002 | fear 100%, pessimism 67%
+  fuming + 😡: 8 tweets (expected 0.5), PMI 3.99, q = 0.000 | anger 100%, disgust 88%
+  tomorrow + 😁: 3 tweets (expected 0.2), PMI 3.95, q = 0.002 | fear 67%
+  cheer + ☺: 4 tweets (expected 0.3), PMI 3.92, q = 0.001 | joy 100%, love 75%, optimism 50%
+  bad + 😤: 3 tweets (expected 0.3), PMI 3.54, q = 0.005 | anger 100%, disgust 100%, sadness 100%
+  smile + ☺: 3 tweets (expected 0.3), PMI 3.40, q = 0.006 | joy 100%, love 100%, optimism 100%
+  nervous + 😳: 3 tweets (expected 0.3), PMI 3.16, q = 0.009 | fear 100%
+  hate + 😩: 5 tweets (expected 0.6), PMI 3.13, q = 0.001 | disgust 100%, anger 80%, sadness 80%
+  love + 💖: 3 tweets (expected 0.3), PMI 3.13, q = 0.009 | joy 100%, love 100%
+
+Emojis with the most significant word partners:
+  😂 6: united, hilarity, bully, dull, hilarious, time
+  ☺ 3: long, cheer, smile
+  ❤ 3: cheer, smile, love
+  😅 2: time, good
+  😩 2: dread, hate
+  😳 2: nervous, tomorrow
+  ☹ 1: watch
+  🍁 1: fall
+  🍂 1: fall
+  🎉 1: birthday
+  💕 1: love
+  💖 1: love
+  😁 1: tomorrow
+  😊 1: happy
+  😍 1: happy
+  😡 1: fuming
+  😤 1: bad
+  😬 1: nervous
+  😭 1: glee

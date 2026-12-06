@@ -22,3 +22,6 @@ run_pipeline <- function(name, only_emotion_words, min_emoji_posts) {
 run_pipeline("main",       only_emotion_words = TRUE,  min_emoji_posts = 3)
 run_pipeline("all_words",  only_emotion_words = FALSE, min_emoji_posts = 3)
 run_pipeline("emoji_min5", only_emotion_words = TRUE,  min_emoji_posts = 5)
+
+# Compare the three runs (steps 7-10) - writes results/robustness/robustness_summary.txt
+source("R/11_robustness.R")

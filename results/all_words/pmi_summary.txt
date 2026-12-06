@@ -1,0 +1,71 @@
+Network tweets (N): 731 | word-emoji pairs (edges): 3999
+Pairs with n_we >= 3 (tested): 166 (4.2% of pairs)
+Significant (one-sided Fisher, BH q < 0.05): 93
+Tested pairs with PMI > 0: 159 | PMI <= 0: 7
+Spearman correlation of raw count with PMI (tested pairs): -0.14
+
+Top pairs by RAW COUNT (what the edge weights emphasise):
+  get + 😂: 12 tweets (expected 7.8), PMI 0.62
+  like + 😂: 11 tweets (expected 7.2), PMI 0.62
+  just + 😂: 11 tweets (expected 12.2), PMI -0.15
+  time + 😂: 9 tweets (expected 3.9), PMI 1.20, q = 0.021 | joy 100%, optimism 56%
+  fuming + 😡: 8 tweets (expected 0.5), PMI 3.90, q = 0.000 | anger 100%, disgust 88%
+  know + 😂: 8 tweets (expected 4.4), PMI 0.86
+  just + 😭: 8 tweets (expected 5.4), PMI 0.56
+  hilarious + 😂: 7 tweets (expected 2.3), PMI 1.62, q = 0.011 | joy 100%
+  just + 😡: 7 tweets (expected 2.4), PMI 1.57, q = 0.016 | anger 86%, disgust 86%
+  think + 😂: 7 tweets (expected 2.6), PMI 1.43, q = 0.020 | joy 71%
+  just + 🙄: 7 tweets (expected 4.0), PMI 0.81
+  even + 🙄: 6 tweets (expected 1.1), PMI 2.49, q = 0.002 | disgust 67%, anger 50%, fear 50%, sadness 50%
+
+Top SIGNIFICANT pairs by PMI (genuinely associated):
+  nudes + 💦: 4 tweets (expected 0.0), PMI 6.93, q = 0.000 | joy 100%, anticipation 75%
+  snapme + 💦: 4 tweets (expected 0.0), PMI 6.34, q = 0.000 | joy 100%, anticipation 75%
+  birthday + 🎉: 4 tweets (expected 0.1), PMI 6.12, q = 0.000 | joy 100%, love 100%, optimism 50%
+  fall + 🍂: 4 tweets (expected 0.1), PMI 6.12, q = 0.000 | joy 75%, love 50%, optimism 50%
+  meet + 😬: 4 tweets (expected 0.1), PMI 5.93, q = 0.000 | fear 75%, pessimism 50%
+  apart + 😐: 3 tweets (expected 0.0), PMI 5.93, q = 0.000 | optimism 100%, pessimism 67%, sadness 67%
+  fall + 🍁: 3 tweets (expected 0.1), PMI 5.71, q = 0.000 | joy 67%, optimism 67%
+  bag + 😐: 3 tweets (expected 0.1), PMI 5.51, q = 0.000 | optimism 100%, pessimism 67%, sadness 67%
+  fallen + 😐: 3 tweets (expected 0.1), PMI 5.51, q = 0.000 | optimism 100%, pessimism 67%, sadness 67%
+  bed + 👌: 3 tweets (expected 0.1), PMI 5.05, q = 0.001 | joy 67%
+  least + 😐: 3 tweets (expected 0.1), PMI 4.93, q = 0.001 | optimism 100%, pessimism 67%, sadness 67%
+  yet + 😐: 3 tweets (expected 0.1), PMI 4.93, q = 0.001 | optimism 100%, pessimism 67%, sadness 67%
+  long + ☺: 3 tweets (expected 0.1), PMI 4.71, q = 0.001 | joy 67%, optimism 67%
+  watch + ☹: 3 tweets (expected 0.1), PMI 4.61, q = 0.001 | disgust 100%, sadness 100%, anger 67%
+  made + 😊: 3 tweets (expected 0.1), PMI 4.51, q = 0.001 | joy 67%, love 67%
+
+Emojis with the most significant word partners:
+  😂 15: blow, fans, united, white, cup, hilarity
+  🙄 8: getting, family, irritate, way, even, week
+  😐 7: apart, bag, fallen, least, yet, today
+  ❤ 6: cheer, awe, smile, make, day, love
+  😡 6: absolutely, fuming, makes, need, always, just
+  😩 5: dread, fest, miss, hate, face
+  😊 4: made, awe, really, happy
+  😭 4: stupid, glee, serious, got
+  ☺ 3: long, cheer, smile
+  😅 3: better, time, good
+  😬 3: meet, new, nervous
+  💕 2: thanks, love
+  💦 2: nudes, snapme
+  🔥 2: burning, new
+  😁 2: going, tomorrow
+  😳 2: nervous, tomorrow
+  🙃 2: today, get
+  🙈 2: another, come
+  ☹ 1: watch
+  🍁 1: fall
+  🍂 1: fall
+  🎉 1: birthday
+  👌 1: bed
+  💁 1: now
+  💖 1: love
+  💙 1: day
+  💜 1: day
+  😍 1: awe
+  😒 1: now
+  😘 1: make
+  😤 1: bad
+  🙏 1: can
+  🤔 1: think

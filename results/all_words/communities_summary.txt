@@ -1,0 +1,71 @@
+Louvain runs: 100 | resolution: 1
+Best modularity Q = 0.375 (all runs: mean 0.373, min 0.369)
+Communities in best run: 16 (all runs: 13-18)
+Stability: mean NMI of runs vs best = 0.81 (share of runs with NMI > 0.9: 0.01)
+Share of edge weight inside communities: 0.47
+Network tweets: 734 | communities tested: 16 of 16 | significant community x emotion results: 46 of 176
+
+C1: 155 words, 4 emojis, 138 tweets
+    emojis: 😂 😅 😥 💀
+    words : get, like, good, know, time, think, see, hilarious, better, sad
+    emotions vs base rate (significant): joy +20 pts, sadness -10 pts
+C2: 142 words, 13 emojis, 109 tweets
+    emojis: ❤ 😊 😘 💕 👍 💙 ✨ 💖
+    words : love, day, make, happy, much, awe, night, people, smile, best
+    emotions vs base rate (significant): joy +33 pts, love +32 pts, optimism +27 pts, sadness -23 pts, anger -21 pts, disgust -20 pts, fear -11 pts, pessimism -8 pts
+C3: 108 words, 6 emojis, 120 tweets
+    emojis: 😭 🙄 🙃 💔 😪 😏
+    words : just, now, got, even, serious, feel, look, still, work, depressing
+    emotions vs base rate (significant): sadness +29 pts, joy -23 pts, optimism -20 pts, love -11 pts, pessimism +8 pts
+C4: 96 words, 10 emojis, 60 tweets
+    emojis: ☺ 👌 🙏 ✌ 😜 💦 😃 😋
+    words : can, cheer, snap, snapchat, wanna, everyone, someone, sorry, dark, snapme
+    emotions vs base rate (significant): joy +26 pts, disgust -23 pts, anger -21 pts, optimism +19 pts, sadness -17 pts, anticipation +12 pts
+C5: 92 words, 7 emojis, 78 tweets
+    emojis: 😩 🙈 ☹ 😠 😓 🔫 ⚽
+    words : back, never, ever, come, nightmare, watch, hate, last, fucking, another
+    emotions vs base rate (significant): joy -29 pts, disgust +24 pts, sadness +23 pts, optimism -20 pts, anger +19 pts, love -12 pts
+C6: 78 words, 7 emojis, 55 tweets
+    emojis: 😍 🤗 🍂 🙌 🍁 😱 🎧
+    words : great, something, girl, lost, breezy, cheering, fall, playful, game, gets
+    emotions vs base rate (significant): love +32 pts, joy +28 pts, disgust -22 pts, anger -19 pts, optimism +16 pts
+C7: 67 words, 7 emojis, 37 tweets
+    emojis: 😳 💪 🙅 😨 👏 😴 😮
+    words : terrible, thought, shocking, whole, world, awful, black, excited, aflcatsswans, class
+    emotions vs base rate (significant): fear +25 pts, love -17 pts
+C8: 64 words, 7 emojis, 44 tweets
+    emojis: 😤 🤔 😞 😄 😫 🙁 ✏
+    words : bad, lol, side, furious, house, mad, stayed, forgot, wrath, intimidated
+    emotions vs base rate (significant): joy -28 pts, anger +26 pts, disgust +26 pts, optimism -20 pts, love -15 pts
+C9: 55 words, 4 emojis, 29 tweets
+    emojis: 😕 😰 😇 🙂
+    words : one, hope, tonight, first, sadness, forever, frown, others, pleasing, straight
+    emotions vs base rate (significant): none
+C10: 51 words, 5 emojis, 32 tweets
+    emojis: 😡 💘 👊 🍕 🧀
+    words : always, fuming, need, makes, tell, tiff, little, pout, free, absolutely
+    emotions vs base rate (significant): anger +39 pts, disgust +26 pts, joy -25 pts
+C11: 50 words, 5 emojis, 25 tweets
+    emojis: 😑 😬 😆 😶 💥
+    words : new, nervous, moment, meet, blues, fuck, goes, hours, alarm, bring
+    emotions vs base rate (significant): none
+C12: 51 words, 4 emojis, 38 tweets
+    emojis: 😢 😐 😁 🌬
+    words : today, tomorrow, going, sleep, fun, break, put, sadly, least, yet
+    emotions vs base rate (significant): sadness +24 pts, pessimism +14 pts
+C13: 47 words, 4 emojis, 25 tweets
+    emojis: 🔥 😷 💯 🎶
+    words : shit, burning, soon, died, hold, rock, songs, wow, gave, grim
+    emotions vs base rate (significant): none
+C14: 29 words, 2 emojis, 15 tweets
+    emojis: 😒 💁
+    words : bitter, fix, nicole, bloody, congrats, nose, cake, pics, sometimes, sparkling
+    emotions vs base rate (significant): disgust +33 pts
+C15: 27 words, 3 emojis, 18 tweets
+    emojis: 😉 💜 ♪
+    words : burst, old, freshers, gym, crying, nails, say, bubble, student, gay
+    emotions vs base rate (significant): joy +33 pts
+C16: 26 words, 3 emojis, 14 tweets
+    emojis: 🤓 😝 😔
+    words : life, help, please, person, real, rejoicing, laughter, depression, news, twitter
+    emotions vs base rate (significant): none
