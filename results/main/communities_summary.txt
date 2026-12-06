@@ -1,0 +1,47 @@
+Louvain runs: 100 | resolution: 1
+Best modularity Q = 0.421 (all runs: mean 0.413, min 0.404)
+Communities in best run: 10 (all runs: 9-13)
+Stability: mean NMI of runs vs best = 0.70 (share of runs with NMI > 0.9: 0.01)
+Share of edge weight inside communities: 0.54
+Network tweets: 732 | communities tested: 10 of 10 | significant community x emotion results: 42 of 110
+
+C1: 42 words, 19 emojis, 133 tweets
+    emojis: ❤ 😊 ☺ 🎉 💕 ✨ 💖 💙
+    words : love, happy, smile, cheer, smiling, hope, beautiful, birthday, optimism, tiff
+    emotions vs base rate (significant): love +30 pts, joy +30 pts, optimism +27 pts, disgust -22 pts, anger -22 pts, sadness -19 pts, fear -13 pts
+C2: 47 words, 4 emojis, 143 tweets
+    emojis: 😂 😅 😇 😱
+    words : good, time, hilarious, lost, sick, horror, bully, angry, dull, frown
+    emotions vs base rate (significant): joy +21 pts, sadness -9 pts, disgust -9 pts, surprise +5 pts
+C3: 29 words, 11 emojis, 74 tweets
+    emojis: 😤 🔥 🤔 💯 😷 🎶 🎧 😏
+    words : shit, bad, furious, blues, mad, holiday, wrath, rage, top, bout
+    emotions vs base rate (significant): anger +20 pts
+C4: 33 words, 7 emojis, 122 tweets
+    emojis: 😭 🙄 😢 😑 💔 ☹ 🍕
+    words : watch, depressing, raging, shaking, start, damn, glee, mourn, swear, break
+    emotions vs base rate (significant): sadness +36 pts, joy -27 pts, optimism -21 pts, disgust +13 pts, love -12 pts, anger +12 pts, pessimism +11 pts, anticipation -7 pts
+C5: 27 words, 9 emojis, 78 tweets
+    emojis: 🙃 😳 😕 😬 😁 💪 😆 😥
+    words : nervous, tomorrow, terrible, friend, anxiety, hell, anger, police, level, school
+    emotions vs base rate (significant): fear +21 pts, joy -16 pts, love -10 pts
+C6: 25 words, 8 emojis, 52 tweets
+    emojis: 🤗 🙏 👌 🍂 ✌ 🍁 👏 💦
+    words : fall, revenge, loving, bitch, elated, grudge, happen, ready, shot, cry
+    emotions vs base rate (significant): optimism +19 pts, anger -18 pts, joy +17 pts, sadness -16 pts, disgust -16 pts
+C7: 20 words, 12 emojis, 51 tweets
+    emojis: 😰 😝 😔 😎 😞 😜 😨 🤓
+    words : real, thought, rejoicing, excited, laughter, depression, sadness, crying, afraid, fault
+    emotions vs base rate (significant): pessimism +11 pts
+C8: 23 words, 9 emojis, 98 tweets
+    emojis: 😩 😡 😒 😓 😪 😠 💁 😴
+    words : fuming, nightmare, hate, fright, alarm, dread, horrible, bloody, broke, late
+    emotions vs base rate (significant): joy -34 pts, disgust +31 pts, anger +25 pts, optimism -23 pts, sadness +19 pts, love -14 pts
+C9: 21 words, 7 emojis, 66 tweets
+    emojis: 😍 😘 🙌 👍 😉 😈 😋
+    words : cheering, show, dark, cheery, playful, wait, food, gloomy, adorable, expect
+    emotions vs base rate (significant): joy +36 pts, love +22 pts, sadness -16 pts, disgust -14 pts
+C10: 12 words, 4 emojis, 30 tweets
+    emojis: 🙈 🙅 🔫 😮
+    words : awful, haunt, loss, scare, distracting, dreadful, flying, gun, hospital, illusion
+    emotions vs base rate (significant): anger +30 pts, disgust +23 pts, fear +18 pts
